@@ -2,4 +2,8 @@ out
 node_modules
 .vscode-test/
 *.vsix
-dist
+dist.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/
